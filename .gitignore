@@ -1,0 +1,12 @@
+build*/
+.vs/
+.vscode/
+
+# design notes, kept out of the repo
+*.pdf
+
+# live credentials, never commit these
+*.ccache
+*.kirbi
+*.keytab
+krb5cc_*
