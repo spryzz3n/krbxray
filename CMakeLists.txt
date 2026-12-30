@@ -17,5 +17,6 @@ endif()
 
 add_library(krbxray
   src/names.cpp
+  src/ticket.cpp
 )
 target_include_directories(krbxray PUBLIC include)
