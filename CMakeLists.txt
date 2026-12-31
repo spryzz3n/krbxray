@@ -16,6 +16,7 @@ else()
 endif()
 
 add_library(krbxray
+  src/ccache.cpp
   src/names.cpp
   src/ticket.cpp
 )
